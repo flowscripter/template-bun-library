@@ -34,3 +34,7 @@ bunx typedoc --readme none index.ts
 - `package.json` -- module metadata; `"module": "index.ts"` for Bun resolution
 
 This line was added to test the docs-only gate and can be removed.
+
+## Badges and Coverage
+
+README badges (version, coverage, docs, license) are SVGs served from this repo's orphan `badges` branch, written on each release by the shared `release-bun-library.yml`; build uses GitHub's workflow badge. The coverage gate uses the org default thresholds (no `with:` block in `validate-bun-library-pr.yml`), so keep line coverage at or above 80%.
