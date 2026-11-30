@@ -1,8 +1,8 @@
 # template-bun-library
 
 [![version](https://raw.githubusercontent.com/flowscripter/template-bun-library/badges/version.svg)](https://github.com/flowscripter/template-bun-library/releases)
-[![build](https://github.com/flowscripter/template-bun-library/actions/workflows/release-bun-library.yml/badge.svg?branch=main)](https://github.com/flowscripter/template-bun-library/actions/workflows/release-bun-library.yml)
-[![coverage](https://raw.githubusercontent.com/flowscripter/template-bun-library/badges/coverage.svg)](https://github.com/flowscripter/template-bun-library/actions/workflows/release-bun-library.yml?query=branch%3Amain)
+[![build](https://github.com/flowscripter/template-bun-library/actions/workflows/release-bun-library.yml/badge.svg?branch=main)](https://github.com/flowscripter/template-bun-library/actions/workflows/release-bun-library.yml?query=branch%3Amain+is%3Asuccess)
+[![coverage](https://raw.githubusercontent.com/flowscripter/template-bun-library/badges/coverage.svg)](https://github.com/flowscripter/template-bun-library/blob/badges/coverage.md)
 [![docs](https://raw.githubusercontent.com/flowscripter/template-bun-library/badges/docs.svg)](https://flowscripter.github.io/template-bun-library/index.html)
 [![license](https://raw.githubusercontent.com/flowscripter/template-bun-library/badges/license.svg)](https://github.com/flowscripter/template-bun-library/blob/main/LICENSE)
 
