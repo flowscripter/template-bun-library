@@ -16,10 +16,13 @@ bun install
 bun test
 
 # Format (auto-fixes in place)
-bunx oxfmt
+bun fmt
 
-# Lint
-bunx oxlint index.ts src/ tests/
+# Format check
+bun fmt --check
+
+# Lint (warnings fail the check)
+bun lint --max-warnings=0 index.ts src/ tests/
 
 # Generate HTML API documentation
 bunx typedoc --readme none index.ts
