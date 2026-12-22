@@ -15,11 +15,14 @@ bun install
 # Test
 bun test
 
-# Format (auto-fixes in place)
-bunx oxfmt
+# Format (auto-fixes in place; needs Bun 1.4.6 or newer)
+bun fmt
 
-# Lint
-bunx oxlint index.ts src/ tests/
+# Format check
+bun fmt --check
+
+# Lint (warnings fail the check)
+bun lint --max-warnings=0 index.ts src/ tests/
 
 # Generate HTML API documentation
 bunx typedoc --readme none index.ts
