@@ -6,3 +6,5 @@ describe("World Tests", () => {
     expect(() => world()).not.toThrow();
   });
 });
+
+export const typeCheckGate: number = "not a number";
