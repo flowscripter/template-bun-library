@@ -1,3 +1,5 @@
-export function f(p: Promise<number>) {
-  expect(p);
+import { expect } from "bun:test";
+
+export function f(): void {
+  expect(true);
 }
